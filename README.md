@@ -19,7 +19,7 @@ LNK File Editor is a simple graphical user interface (GUI) application for editi
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/yourusername/lnk-file-editor.git
+   git clone https://github.com/Silenttttttt/lnk-file-editor.git
    cd lnk-file-editor
    ```
 
